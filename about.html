@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About - Xander's Wood Products</title>
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins">
+  <script src="js/clock.js" defer></script>
+  <link rel="stylesheet" href="css/sitename.css">
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    body, h1, h2, h3, h4, h5 { font-family: "Poppins", sans-serif; }
+    body { font-size: 16px; }
+  </style>
+</head>
+<body>
+  <!-- Live clock -->
+  <div id="live-clock"></div>
+  <!-- Sidebar / Navigation -->
+  <nav class="w3-sidebar w3-red w3-collapse w3-top w3-large w3-padding" style="z-index:3;width:300px;font-weight:bold;" id="mySidebar">
+    <br>
+    <div class="w3-container">
+  <h3 class="w3-padding-64">
+    <a href="index.html" style="text-decoration: none;">
+      <b>Xander's Wood<br>Products</b>
+    </a>
+  </h3>
+    </div>
+    <div class="w3-bar-block">
+      <a href="index.html" class="w3-bar-item w3-button w3-hover-white">Home</a> 
+      <a href="index.html#services" class="w3-bar-item w3-button w3-hover-white">Services</a> 
+      <a href="products.html" class="w3-bar-item w3-button w3-hover-white">Products</a> 
+      <a href="#designers" class="w3-bar-item w3-button w3-white">Designers</a> 
+      <a href="index.html#contact" class="w3-bar-item w3-button w3-hover-white">Contact</a>
+      <a href="reflection.html" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Reflection</a>
+    </div>
+  </nav>
+
+  <!-- Main Page Content -->
+  <div class="w3-main" style="margin-left:340px;margin-right:40px">
+
+   <!-- Designers / About Me Section -->
+    <div class="w3-container" id="designers" style="margin-top:80px">
+      <h1 class="w3-jumbo"><b>About &amp; Designers</b></h1>
+      <h1 class="w3-xxxlarge w3-text-red"><b>Who I Am.</b></h1>
+      <hr style="width:50px;border:5px solid red" class="w3-round">
+      <p><b>Meet the craftsman behind Xander's Wood Products.</b></p>
+      <p>
+        Hi, I'm Xander Dekker. I started Xander's Wood Products out of a passion for woodworking and creating functional, lasting pieces by hand. Every item from custom dining tables and minimalist side tables to outdoor birdhouses and desk organizers is carefully shaped, sanded, and finished in my workshop using sustainably sourced hardwood.
+      </p>
+    </div>
+
+    <!-- Full-Width Designer Feature Card -->
+    <div class="w3-row-padding w3-margin-top">
+      <div class="w3-col s12">
+        <div class="w3-light-grey w3-card w3-row">
+          
+          <!-- Left Column: Photo -->
+          <div class="w3-col m5 l4">
+            <img src="images/xander.jpg" alt="Xander Dekker" style="width:100%; height:100%; min-height:350px; object-fit:cover; display:block;" >
+          </div>
+
+          <!-- Right Column: Bio & Approach -->
+          <div class="w3-col m7 l8 w3-padding-large">
+            <h2><b>Xander Dekker</b></h2>
+            <p class="w3-opacity w3-large">CEO &amp; Founder</p>
+            <hr style="border-top: 1px solid #ccc;">
+            <p style="font-size: 17px; line-height: 1.6;">
+              Specializing in custom furniture design, precision joinery, and natural wood finishes built to last for generations. Every project begins with hand selecting quality timber and ensuring every joint, edge, and finish meets the highest standard of craftsmanship.
+            </p>
+            <p><b>Our approach to every build:</b></p>
+            <ul class="w3-ul">
+              <li>✔ Sustainably sourced hardwoods</li>
+              <li>✔ Custom sizing and personalized finishes</li>
+              <li>✔ Hand crafted durability made to last</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+</body>
+</html>

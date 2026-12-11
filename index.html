@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Xander's Wood Products</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/6/w3.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins">
+<link rel="stylesheet" href="css/sitename.css">
+<script src="js/clock.js" defer></script>
+<style>
+body,h1,h2,h3,h4,h5 {font-family: "Poppins", sans-serif}
+body {font-size:16px;}
+.photo-grid {column-count:2;column-gap:16px}
+.photo-grid img {display:block;width:100%;margin-top:16px;opacity:0.8;cursor:pointer}
+.photo-grid img:hover {opacity:1}
+dialog {
+  border:0;
+  padding:0;
+  width:min(900px,90%);
+}
+dialog::backdrop {
+  background:rgba(0,0,0,0.85);
+}
+@media (max-width:600px) {
+  .photo-grid {column-count:1}
+}
+</style>
+</head>
+<body>
+<div id="live-clock"></div>
+<!-- Sidebar/menu -->
+<nav class="w3-sidebar w3-red w3-collapse w3-top w3-large w3-padding" style="z-index:3;width:300px;font-weight:bold;" id="mySidebar"><br>
+  <a href="javascript:void(0)" onclick="w3_close()" class="w3-button w3-hide-large w3-display-topleft" style="width:100%;font-size:22px">Close Menu</a>
+  <div class="w3-container">
+  <h3 class="w3-padding-64">
+    <a href="index.html" onclick="w3_close()" style="text-decoration: none;">
+      <b>Xander's Wood<br>Products</b>
+    </a>
+  </h3>
+</div>
+  <div class="w3-bar-block">
+    <a href="index.html" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Home</a> 
+    <a href="#services" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Services</a> 
+    <a href="products.html" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Products</a> 
+    <a href="about.html" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Designers</a> 
+    <a href="#contact" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Contact</a>
+    <a href="reflection.html" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Reflection</a>
+  </div>
+</nav>
+
+<!-- Top menu on small screens -->
+<header class="w3-container w3-top w3-hide-large w3-red w3-xlarge w3-padding">
+  <a href="javascript:void(0)" class="w3-button w3-red w3-margin-right" onclick="w3_open()">☰</a>
+  <span>Xander's Wood Products</span>
+</header>
+
+<!-- Overlay effect when opening sidebar on small screens -->
+<div class="w3-overlay w3-hide-large" onclick="w3_close()" style="cursor:pointer" title="close side menu" id="myOverlay"></div>
+
+<!-- !PAGE CONTENT! -->
+<div class="w3-main" style="margin-left:340px;margin-right:40px">
+
+  <!-- Header -->
+  <div class="w3-container" style="margin-top:80px" id="showcase">
+    <p class="w3-large w3-text-grey" style="margin-bottom: 0; text-transform: uppercase; letter-spacing: 2px;"><b>Handcrafted Products</b></p>
+<h1 class="w3-jumbo w3-text-red" style="margin-top: 0;"><b>Showcase.</b></h1>
+<hr style="width:50px;border:5px solid #b87a3d" class="w3-round">
+  </div>
+  
+  <!-- Photo gallery (modal) -->
+<a href="products.html" style="text-decoration: none; display: block;">
+  <div class="marquee-container" style="cursor: pointer;">
+    <video autoplay loop muted playsinline style="width: 100%; height: auto; display: block;">
+      <source src="images/animo-carousel-flow-720p.webm" type="video/webm">
+    </video>
+  </div>
+</a>
+
+  <!-- Image Dialog -->
+<dialog id="modal01" class="w3-black w3-animate-zoom">
+  <button class="w3-button w3-black w3-xxlarge w3-display-topright" commandfor="modal01" command="close" title="Close image">×</button>
+  
+  <div class="w3-container w3-padding-32 w3-center">
+    <h2>Featured Wood Products</h2>
+    <img src="images/Side Table.jpg" style="max-width: 80%; height: auto; margin-top: 16px; border-radius: 8px;" alt="Featured Wood Products">
+    <img src="images/Bird house.jpg" style="max-width: 80%; height: auto; margin-top: 16px; border-radius: 8px;" alt="Featured Wood Products">
+    
+  </div>
+</dialog>
+
+<!-- Services Section -->
+<div class="w3-container" id="services" style="margin-top:75px">
+  <h1 class="w3-xxxlarge w3-text-red"><b>Services.</b></h1>
+  <hr style="width:50px;border:5px solid red" class="w3-round">
+  <p><b>Custom woodworking crafted to fit your space and style.</b></p>
+  <p>
+    At Xander's Wood Products, every piece is built by hand using sustainably sourced hardwoods and durable finishes. Whether you are looking for a ready made accent piece or a one of a kind build, we work with you from initial measurements to the final coat of oil or lacquer.
+  </p>
+  <p><b>What we offer:</b></p>
+<ul class="w3-ul" style="line-height: 1.8;">
+  <li><b>Custom Furniture Builds:</b> Dining tables, side tables, and shelving tailored to your exact dimensions.</li>
+  <li><b>Home &amp; Desk Organizers:</b> Handcrafted pencil holders, coasters, and everyday functional pieces.</li>
+  <li><b>Outdoor Woodwork:</b> Weather sealed bird houses and garden accents built to handle the elements.</li>
+  <li><b>Custom Finishes &amp; Sizing:</b> Choose your preferred wood grain, stain, or natural matte finish.</li>
+</ul>
+</div>
+  
+
+
+  
+  <!-- Contact -->
+  <div class="w3-container" id="contact" style="margin-top:75px">
+    <h1 class="w3-xxxlarge w3-text-red"><b>Contact.</b></h1>
+    <hr style="width:50px;border:5px solid red" class="w3-round">
+    <p>Do you want me to build something custom? Fill out the form and tell us the details.</p>
+    <form action="/action_page.php" target="_blank">
+      <div class="w3-section">
+        <label>Name</label>
+        <input class="w3-input w3-border" type="text" name="Name" required>
+      </div>
+      <div class="w3-section">
+        <label>Email</label>
+        <input class="w3-input w3-border" type="email" name="Email" required>
+      </div>
+      <div class="w3-section">
+  <label>Project Type</label>
+  <select class="w3-input w3-border" name="ProjectType">
+    <option value="Custom Furniture">Custom Furniture Build</option>
+    <option value="Home & Desk Organizer">Home &amp; Desk Organizer</option>
+    <option value="Outdoor Woodwork">Outdoor Woodwork</option>
+    <option value="Custom Finish / Other">Custom Finish / Other</option>
+  </select>
+</div>
+      <div class="w3-section">
+        <label>Message</label>
+        <input class="w3-input w3-border" type="text" name="Message" required>
+      </div>
+      <button type="submit" class="w3-button w3-block w3-padding-large w3-red w3-margin-bottom">Send Message</button>
+    </form>  
+  </div>
+
+<!-- End page content -->
+</div>
+
+<!-- W3.CSS Container -->
+<div class="w3-light-grey w3-container w3-center w3-padding-32" style="margin-top:75px;padding-right:58px">
+<p class="w3-right">&copy; 2026 Xander's Wood Products. Handcrafted locally.</p>
+
+<script>
+const sidebar = document.getElementById("mySidebar");
+const overlay = document.getElementById("myOverlay");
+const imageDialog = document.getElementById("modal01");
+const dialogImage = document.getElementById("img01");
+const caption = document.getElementById("caption");
+
+function w3_open() {
+  sidebar.style.display = "block";
+  overlay.style.display = "block";
+}
+
+function w3_close() {
+  sidebar.style.display = "none";
+  overlay.style.display = "none";
+}
+
+function onClick(image) {
+  dialogImage.src = image.src;
+  dialogImage.alt = image.alt;
+  caption.textContent = image.alt;
+  imageDialog.showModal();
+}
+</script>
+
+</body>
+</html>
